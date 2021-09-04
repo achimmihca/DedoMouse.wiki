@@ -1,1 +1,89 @@
+# DedoMouse - Wiki
 Welcome to the DedoMouse wiki!
+
+## Download
+Download the latest version from [here](https://github.com/achimmihca/DedoMouse/releases/latest).
+
+Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
+
+## Gestures and Mouse Actions
+<i>Tip: You can test these gestures in the app without performing mouse actions. The status bar shows the last performed gesture.</i>
+
+<table>
+    <tr><th>
+        Mouse Action
+    </th>
+    <th>
+        Description
+    </th>
+    <th>
+        Image
+    </th>
+    </tr><tr>
+        <td width="20%">
+            Left click
+        </td>
+        <td width="40%">
+            Move index finger near thumb.
+        </td>
+        <td width="40%">
+            <img src="./images/left-click.jpg" alt="left-click image" width="30%">
+        </td>
+    </tr>
+    <tr>
+        <td width="20%">
+            Right click
+        </td>
+        <td width="40%">
+            Move middle and ring finger near thumb.
+        </td>
+        <td width="40%">
+            <img src="./images/right-click.jpg" alt="right-click image" width="30%">
+        </td>
+    </tr>
+    <tr>
+        <td width="20%">
+            Middle click
+        </td>
+        <td width="40%">
+            Move ring finger and pinky near thumb.
+        </td>
+        <td width="40%">
+            <img src="./images/middle-click.jpg" alt="middle-click image" width="30%">
+        </td>
+    </tr>
+    <tr>
+        <td width="20%">
+            Scroll up
+        </td>
+        <td width="40%">
+            Thumb up gesture.
+        </td>
+        <td width="40%">
+            <img src="./images/scroll-up.jpg" alt="scroll-up image" width="30%">
+        </td>
+    </tr>
+    <tr>
+        <td width="20%">
+            Scroll down
+        </td>
+        <td width="40%">
+            Thumb down gesture.
+        </td>
+        <td width="40%">
+            <img src="./images/scroll-down.jpg" alt="scroll-down image" width="30%">
+        </td>
+    </tr>
+    <tr>
+        <td width="20%">
+            Drag and Drop
+        </td>
+        <td width="40%">
+            Hold left click gesture for some time to start a mouse-drag.<br>
+            Release the gesture to end the mouse-drag.
+        </td>
+        <td width="40%">
+            <img src="./images/left-click.jpg" alt="left-click image" width="30%">
+        </td>
+    </tr>
+</table>
