@@ -1,10 +1,18 @@
 # DedoMouse - Wiki
 Welcome to the DedoMouse wiki!
 
-## Download
+## Installation
 Download the latest version from [here](https://github.com/achimmihca/DedoMouse/releases/latest).
 
-Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
+### Installation - Windows
+Unzip the archive and start DedoMouse.exe &mdash; no further installation needed.
+
+### Installation - Linux
+The following has been tested with Ubuntu 20.04.
+
+- There is a [known issue](https://stackoverflow.com/questions/65751536/importerror-libopengl-so-0-cannot-open-shared-object-file-no-such-file-or-dir) with the used UI library. To fix it run: `sudo apt install freeglut3 freeglut3-dev`
+- Unzip the archive and start DedoMouse with root privileges: `sudo ./DedoMouse`
+    - root privileges are needed for the used [mouse library](https://pypi.org/project/mouse/)
 
 ## Gestures and Mouse Actions
 <i>Tip: You can test these gestures in the app without performing mouse actions. The status bar shows the last performed gesture.</i>
