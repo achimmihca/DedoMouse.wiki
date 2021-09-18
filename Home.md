@@ -17,15 +17,6 @@ The following has been tested with Ubuntu 20.04.
 ## Gestures and Mouse Actions
 <i>Tip: You can test these gestures in the app without performing mouse actions. The status bar shows the last performed gesture.</i>
 
-<style>
-    .gesture-image {
-        max-width: 100%;
-        max-height: 100%;
-        height: 100%;
-        width: 200px;
-    }
-</style>
-
 <table>
     <tr><th>
         Mouse Action
@@ -44,7 +35,8 @@ The following has been tested with Ubuntu 20.04.
             Move index finger near thumb.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/left-click.jpg" alt="left-click image">
+            <img src="./images/left-click.jpg" alt="left-click image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
     <tr>
@@ -55,7 +47,8 @@ The following has been tested with Ubuntu 20.04.
             Move middle and ring finger near thumb.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/right-click.jpg" alt="right-click image">
+            <img src="./images/right-click.jpg" alt="right-click image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
     <tr>
@@ -66,7 +59,8 @@ The following has been tested with Ubuntu 20.04.
             Move ring finger and pinky near thumb.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/middle-click.jpg" alt="middle-click image">
+            <img src="./images/middle-click.jpg" alt="middle-click image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
     <tr>
@@ -77,7 +71,8 @@ The following has been tested with Ubuntu 20.04.
             Thumb up gesture.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/scroll-up.jpg" alt="scroll-up image">
+            <img src="./images/scroll-up.jpg" alt="scroll-up image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
     <tr>
@@ -88,7 +83,8 @@ The following has been tested with Ubuntu 20.04.
             Thumb down gesture.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/scroll-down.jpg" alt="scroll-down image">
+            <img src="./images/scroll-down.jpg" alt="scroll-down image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
     <tr>
@@ -100,7 +96,8 @@ The following has been tested with Ubuntu 20.04.
             Release the gesture to end the mouse-drag.
         </td>
         <td width="40%">
-            <img class="gesture-image" src="./images/left-click.jpg" alt="left-click image">
+            <img src="./images/left-click.jpg" alt="left-click image"
+                 style="max-width:100%; max-height: 100%; width: 150px;">
         </td>
     </tr>
 </table>
