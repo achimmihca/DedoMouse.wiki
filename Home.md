@@ -9,6 +9,15 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
 ## Gestures and Mouse Actions
 <i>Tip: You can test these gestures in the app without performing mouse actions. The status bar shows the last performed gesture.</i>
 
+<style>
+    .gesture-image {
+        max-width: 100%;
+        max-height: 100%;
+        height: 100%;
+        width: 200px;
+    }
+</style>
+
 <table>
     <tr><th>
         Mouse Action
@@ -27,7 +36,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Move index finger near thumb.
         </td>
         <td width="40%">
-            <img src="./images/left-click.jpg" alt="left-click image" width="30%">
+            <img class="gesture-image" src="./images/left-click.jpg" alt="left-click image">
         </td>
     </tr>
     <tr>
@@ -38,7 +47,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Move middle and ring finger near thumb.
         </td>
         <td width="40%">
-            <img src="./images/right-click.jpg" alt="right-click image" width="30%">
+            <img class="gesture-image" src="./images/right-click.jpg" alt="right-click image">
         </td>
     </tr>
     <tr>
@@ -49,7 +58,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Move ring finger and pinky near thumb.
         </td>
         <td width="40%">
-            <img src="./images/middle-click.jpg" alt="middle-click image" width="30%">
+            <img class="gesture-image" src="./images/middle-click.jpg" alt="middle-click image">
         </td>
     </tr>
     <tr>
@@ -60,7 +69,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Thumb up gesture.
         </td>
         <td width="40%">
-            <img src="./images/scroll-up.jpg" alt="scroll-up image" width="30%">
+            <img class="gesture-image" src="./images/scroll-up.jpg" alt="scroll-up image">
         </td>
     </tr>
     <tr>
@@ -71,7 +80,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Thumb down gesture.
         </td>
         <td width="40%">
-            <img src="./images/scroll-down.jpg" alt="scroll-down image" width="30%">
+            <img class="gesture-image" src="./images/scroll-down.jpg" alt="scroll-down image">
         </td>
     </tr>
     <tr>
@@ -83,7 +92,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no installation needed.
             Release the gesture to end the mouse-drag.
         </td>
         <td width="40%">
-            <img src="./images/left-click.jpg" alt="left-click image" width="30%">
+            <img class="gesture-image" src="./images/left-click.jpg" alt="left-click image">
         </td>
     </tr>
 </table>
