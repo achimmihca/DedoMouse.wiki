@@ -14,6 +14,12 @@ The following has been tested with Ubuntu 20.04.
 - Unzip the archive and start DedoMouse with root privileges: `sudo ./DedoMouse`
     - root privileges are needed for the used [mouse library](https://pypi.org/project/mouse/)
 
+### Installation - MacOS
+There is no ready-to-use executable of DedoMouse for MacOS yet.
+
+However, one can download the repository and create an executable manually.
+The steps to do this are described [here](https://github.com/achimmihca/DedoMouse#development).
+
 ## Gestures and Mouse Actions
 <i>Tip: You can test these gestures in the app without performing mouse actions. The status bar shows the last performed gesture.</i>
 
