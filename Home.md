@@ -11,7 +11,7 @@ Unzip the archive and start DedoMouse.exe &mdash; no further installation needed
 The following has been tested with Ubuntu 20.04.
 
 - There is a [known issue](https://stackoverflow.com/questions/65751536/importerror-libopengl-so-0-cannot-open-shared-object-file-no-such-file-or-dir) with the used UI library. To fix it run: `sudo apt install freeglut3 freeglut3-dev`
-- Unzip the archive and start DedoMouse with root privileges: `./DedoMouse`
+- Unzip the archive and start DedoMouse: `./DedoMouse`
     - Note that the used [mouse library](https://github.com/asweigart/pyautogui) has been created for the (X Window System (X11))[http://www.opengroup.org/tech/desktop/x-window-system/]. Thus, a desktop environment that uses Wayland might not work.
 
 ### Installation - MacOS
